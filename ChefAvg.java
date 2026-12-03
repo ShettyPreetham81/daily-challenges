@@ -33,5 +33,6 @@ public class ChefAvg {
                 System.out.println("FAIL");
             }
         }
+        scanner.close();
     }
 }
