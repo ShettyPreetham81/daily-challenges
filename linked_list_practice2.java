@@ -38,8 +38,38 @@ public class linked_list_practice2 {
         }
     }
 
+    //deletion at begining
+    public void delBeg(){
+        if(head==null){
+            System.out.println("Empty");
+            return;
+        }
+        Node temp = head;
+        head = temp.next; //removed node will be collected by GC 
+    }
+
+    //delete at end
+    public void delEnd(){
+        if(head==null){
+            System.out.println("Empty");
+            return;
+        }
+        Node temp = head;
+        Node prev=null;
+        while( temp.next != null){
+            prev=temp;
+            temp=temp.next;
+        }
+        prev.next=null;
+        //temp which is last element will be collected by GC
+    }
+
     //print LL
     public void display(){
+        if(head==null){
+            System.out.println("List is empty");
+            return;
+        }
         Node temp = head;
         while(temp.next!=null){
             System.out.println(temp.data);
@@ -53,6 +83,10 @@ public class linked_list_practice2 {
         list.addFirst("b");
         list.addLast("g");
         list.addLast("k");
+        //list.display();
+        //list.delBeg();
+        list.delEnd();
         list.display();
+
     }
 }
