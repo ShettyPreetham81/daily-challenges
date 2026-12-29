@@ -85,7 +85,7 @@ public class linked_list_practice2 {
         list.addLast("k");
         //list.display();
         //list.delBeg();
-        list.delEnd();
+        //list.delEnd();
         list.display();
 
     }
